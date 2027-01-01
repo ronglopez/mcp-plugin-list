@@ -1,0 +1,24 @@
+name: Check
+
+# No branch or path filter on pull requests. A required check that is skipped
+# never reports back, and the pull request could then not be merged.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  # Offline only, so a service that is down never blocks a pull request. The
+  # rules for main require a check with this name.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 check_plugins.py
+      - run: python3 -m unittest test_check_plugins

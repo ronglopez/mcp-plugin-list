@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "slug": "hugging-face",
+      "name": "Hugging Face",
+      "publisher": "Hugging Face",
+      "description": "Search models, datasets, Spaces and papers on the Hugging Face Hub.",
+      "docs_url": "https://huggingface.co/docs/hub/agents-mcp",
+      "url": "https://huggingface.co/mcp",
+      "auth_type": "none"
+    },
+    {
+      "slug": "context7",
+      "name": "Context7",
+      "publisher": "Upstash",
+      "description": "Look up current documentation and code examples for programming libraries.",
+      "docs_url": "https://context7.com/docs/resources/all-clients",
+      "url": "https://mcp.context7.com/mcp",
+      "auth_type": "none"
+    },
+    {
+      "slug": "cloudflare-docs",
+      "name": "Cloudflare Docs",
+      "publisher": "Cloudflare",
+      "description": "Search Cloudflare's developer documentation.",
+      "docs_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "auth_type": "none"
+    },
+    {
+      "slug": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "publisher": "Microsoft",
+      "description": "Search Microsoft's official documentation and code samples.",
+      "docs_url": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "auth_type": "none"
+    },
+    {
+      "slug": "playwright",
+      "name": "Playwright",
+      "publisher": "Microsoft",
+      "description": "Control a web browser on this computer: open pages, click, type and read what is shown.",
+      "docs_url": "https://playwright.dev/docs/getting-started-mcp",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@0.0.88"],
+      "auth_type": "none",
+      "note": "Runs on this computer and needs Node.js."
+    }
+  ]
+}

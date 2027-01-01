@@ -1,0 +1,24 @@
+{
+  "attribution": {
+    "sessionUrl": false
+  },
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Bash(gh pr merge *)",
+      "Bash(gh api */merge*)",
+      "Bash(gh api *mergePullRequest*)",
+      "Bash(gh api *AutoMerge*)",
+      "mcp__github__merge_pull_request",
+      "mcp__claude_ai_github__merge_pull_request",
+      "mcp__plugin_github_github__merge_pull_request",
+      "mcp__github__enable_pr_auto_merge",
+      "Edit(/check_plugins.py)",
+      "Edit(/test_check_plugins.py)",
+      "Edit(/monthly-task.md)",
+      "Edit(/.github/**)",
+      "Edit(/.claude/**)"
+    ]
+  }
+}

@@ -7,7 +7,7 @@
       "publisher": "Hugging Face",
       "description": "Search models, datasets, Spaces and papers on the Hugging Face Hub.",
       "docs_url": "https://huggingface.co/docs/hub/agents-mcp",
-      "url": "https://huggingface.co/mcp-moved",
+      "url": "https://huggingface.co/mcp",
       "auth_type": "none"
     },
     {

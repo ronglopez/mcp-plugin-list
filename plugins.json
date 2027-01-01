@@ -44,9 +44,21 @@
       "description": "Control a web browser on this computer: open pages, click, type and read what is shown.",
       "docs_url": "https://playwright.dev/docs/getting-started-mcp",
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@0.0.88"],
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.88"
+      ],
       "auth_type": "none",
       "note": "Runs on this computer and needs Node.js."
+    },
+    {
+      "slug": "hugging-face",
+      "name": "Hugging Face",
+      "publisher": "Hugging Face",
+      "description": "Search models, datasets, Spaces and papers on the Hugging Face Hub.",
+      "docs_url": "https://huggingface.co/docs/hub/agents-mcp",
+      "url": "https://huggingface.co/mcp",
+      "auth_type": "none"
     }
   ]
 }
